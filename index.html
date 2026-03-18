@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grand Aura | Luxury Hotel & Banquets</title>
+
+    <!-- Elegant Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Link to CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION HEADER -->
+    <nav>
+        <!-- LOGO CONTAINER -->
+        <a href="#home" class="logo-container" style="text-decoration: none;">
+            <img src="images/grand_aura_logo.png" alt="Grand Aura Logo" class="logo-img">
+            <div class="logo">The Grand Aura</div>
+        </a>
+        
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#facilities" class="nav-link">Facilities</a></li>
+            <li><a href="#booking" class="nav-link">Book Now</a></li>
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+
+        <!-- NEW: MOBILE HAMBURGER MENU ICON -->
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT AREA -->
+    <main>
+
+        <!-- FULL-SCREEN CINEMATIC HOME SECTION -->
+        <section id="home" class="hero-fullscreen">
+            
+            <!-- Background Image Slideshow -->
+            <div class="hero-slider">
+                <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=2069&auto=format&fit=crop');"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1541971875076-8f970d573be6?q=80&w=2000&auto=format&fit=crop');"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1510076857177-7470076d4098?q=80&w=2072&auto=format&fit=crop');"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1974&auto=format&fit=crop');"></div>
+            </div>
+
+            <!-- Dark Transparent Overlay (Makes text readable) -->
+            <div class="hero-overlay"></div>
+
+            <!-- Centered Text Content -->
+            <div class="hero-content">
+                <h1>Where Elegance Meets Celebration</h1>
+                <p>Host your dream weddings, corporate galas, and private events in the city's most luxurious banquet hotel.</p>
+                <a href="#contact" style="text-decoration: none;">
+                    <button class="btn">Book Your Event</button>
+                </a>
+            </div>
+            
+        </section>
+       
+
+        <!-- FACILITIES SECTION -->
+        <section id="facilities" class="page-section">
+            <h2 class="section-title">Our Premium Facilities</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-top: -30px; margin-bottom: 40px;">Click on
+                any facility to view the full image gallery.</p>
+
+            <div class="facilities-grid">
+                <!-- Facility Cards (Same as yours) -->
+                <div class="card" onclick="openGallery('suites', 'Luxury Bridal & Guest Suites')">
+                    <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=1925&auto=format&fit=crop"
+                        alt="Luxury Rooms">
+                    <div class="card-content">
+                        <h3>Luxury Suites</h3>
+                        <p>Ocean-view rooms, premium beds, and marble washrooms. <br><br><i>📸 Click to view gallery</i>
+                        </p>
+                    </div>
+                </div>
+                <div class="card" onclick="openGallery('ballroom', 'The Crystal Ballroom')">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070&auto=format&fit=crop"
+                        alt="Royal Wedding Hall">
+                    <div class="card-content">
+                        <h3>The Crystal Ballroom</h3>
+                        <p>A 10,000 sq.ft pillarless hall for grand weddings. <br><br><i>📸 Click to view gallery</i>
+                        </p>
+                    </div>
+                </div>
+                <div class="card" onclick="openGallery('dining', 'Aura Fine Dining')">
+                    <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=2070&auto=format&fit=crop"
+                        alt="Luxury Dining">
+                    <div class="card-content">
+                        <h3>Aura Fine Dining</h3>
+                        <p>Multi-cuisine gourmet catering by Michelin-star chefs. <br><br><i>📸 Click to view
+                                gallery</i></p>
+                    </div>
+                </div>
+                <div class="card" onclick="openGallery('bar', 'The Velvet Lounge & Bar')">
+                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1974&auto=format&fit=crop"
+                        alt="Luxury Bar">
+                    <div class="card-content">
+                        <h3>Velvet Lounge Bar</h3>
+                        <p>Premium cocktails, vintage wines, and relaxing music. <br><br><i>📸 Click to view gallery</i>
+                        </p>
+                    </div>
+                </div>
+                <div class="card" onclick="openGallery('gym', 'Aura Fitness Center')">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop"
+                        alt="Gym">
+                    <div class="card-content">
+                        <h3>Fitness Center</h3>
+                        <p>State-of-the-art equipment to keep you active during your stay. <br><br><i>📸 Click to view
+                                gallery</i></p>
+                    </div>
+                </div>
+                <div class="card" onclick="openGallery('spa', 'Serenity Spa & Wellness')">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=2070&auto=format&fit=crop"
+                        alt="Spa">
+                    <div class="card-content">
+                        <h3>Serenity Spa</h3>
+                        <p>Rejuvenating massages, saunas, and holistic wellness. <br><br><i>📸 Click to view gallery</i>
+                        </p>
+                    </div>
+                </div>
+                <div class="card" onclick="openGallery('parking', 'Valet & Secure Parking')">
+                    <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?q=80&w=2070&auto=format&fit=crop"
+                        alt="Parking">
+                    <div class="card-content">
+                        <h3>Valet Parking</h3>
+                        <p>Secure underground parking with 24/7 complimentary valet. <br><br><i>📸 Click to view
+                                gallery</i></p>
+                    </div>
+                </div>
+                <div class="card" onclick="openGallery('kids', 'Kids Play Area')">
+                    <img src="https://images.unsplash.com/photo-1566579090262-51cde5ebe92e?q=80&w=2070&auto=format&fit=crop"
+                        alt="Kids Play Area">
+                    <div class="card-content">
+                        <h3>Kids Play Area</h3>
+                        <p>Safe, fun, and colorful indoor playgrounds for the little ones. <br><br><i>📸 Click to view
+                                gallery</i></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONLINE BOOKING SECTION -->
+        <section id="booking" class="page-section">
+            <h2 class="section-title">Reserve Your Experience</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-top: -30px; margin-bottom: 40px;">Check availability for suites, banquets, and fine dining.</p>
+            
+            <div class="booking-container">
+                <form class="booking-form" onsubmit="submitBooking(event)">
+                    <div class="booking-grid">
+                        
+                        <div class="booking-group">
+                            <label for="serviceType">Service Type</label>
+                            <select id="serviceType" required>
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="suite">Luxury Suite</option>
+                                <option value="ballroom">The Crystal Ballroom</option>
+                                <option value="dining">Aura Fine Dining</option>
+                                <option value="spa">Spa & Wellness Session</option>
+                            </select>
+                        </div>
+
+                        <div class="booking-group">
+                            <label for="checkIn">Check-In / Event Date</label>
+                            <input type="date" id="checkIn" required>
+                        </div>
+
+                        <div class="booking-group">
+                            <label for="checkOut">Check-Out Date</label>
+                            <input type="date" id="checkOut">
+                        </div>
+
+                        <div class="booking-group">
+                            <label for="guests">Number of Guests</label>
+                            <input type="number" id="guests" min="1" placeholder="E.g., 2" required>
+                        </div>
+
+                    </div>
+                    <button type="submit" class="btn booking-btn">Check Availability</button>
+                </form>
+            </div>
+        </section>
+
+       <!-- ADVANCED ABOUT US SECTION -->
+        <section id="about" class="page-section">
+            <h2 class="section-title reveal">Our Heritage</h2>
+            
+            <div class="about-container">
+                <!-- High-Tech Overlapping Image Collage -->
+                <div class="about-collage reveal">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop" alt="Hotel Interior" class="collage-main">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop" alt="Fine Details" class="collage-sub1">
+                    <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=2070&auto=format&fit=crop" alt="Celebration" class="collage-sub2">
+                </div>
+
+                <div class="about-text reveal delay-1">
+                    <h2>Crafting Memories Since 1998</h2>
+                    <p>At The Grand Aura, we believe that every event is a masterpiece waiting to be painted. Founded on the principles of royal hospitality and modern luxury, our banquet hotel has been the breathtaking backdrop to thousands of magical weddings and prestigious corporate galas.</p>
+                    <p>Our dedicated team of world-class Michelin-star chefs, meticulous event planners, and hospitality experts work tirelessly behind the scenes so that you can step into the spotlight.</p>
+                    <p class="signature">"Your vision, our canvas."</p>
+                </div>
+            </div>
+
+            <!-- Animated Statistics Counters -->
+            <div class="about-stats reveal">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="25">0</h3>
+                    <p>Years of Excellence</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="5000">0</h3><span>+</span>
+                    <p>Events Hosted</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="150">0</h3>
+                    <p>Luxury Suites</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="5">0</h3><span>-Star</span>
+                    <p>Premium Hospitality</p>
+                </div>
+            </div>
+
+            <!-- FAQ SECTION (Kept from your previous request) -->
+            <div class="faq-section reveal delay-1">
+                <h2 class="section-title" style="margin-top: 50px; font-size: 2.5rem;">Hotel Rules & FAQs</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">What are the check-in and check-out times? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Standard check-in time is 3:00 PM, and check-out is at 11:00 AM. Early check-in or late check-out can be requested subject to availability.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you have house rules for banquets and events? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Yes. To comply with city noise ordinances, all event music must conclude by 12:00 AM. Outside catering is only permitted for specific dietary restrictions.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Is a security deposit required for event bookings? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Yes, a 25% non-refundable deposit is required to secure your date. A refundable damage deposit will also be held and released within 48 hours post-event.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CONTACT US SECTION -->
+        <section id="contact" class="page-section">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>📍 9A/1, Riverside, Grand City, Badulla</p>
+                    <p>📞 +94 766 001 2365</p>
+                    <p>✉️ events@thegrandaura.com</p>
+                    <br>
+                    <h3>Business Hours</h3>
+                    <p>Everyday: 9:00 AM - 9:00 PM</p>
+                    <p>Event Tours by appointment only.</p>
+                </div>
+
+                <div class="contact-form">
+                    <form onsubmit="submitForm(event)">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label>Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label>Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="event" required>
+                            <label>Event Type (e.g. Wedding, Corporate)</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label>Tell us about your event...</label>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo">The Grand Aura</h2>
+            <p class="footer-tagline">Where Elegance Meets Celebration.</p>
+            <div class="social-links">
+                <a href="#">FB</a>
+                <a href="#">IG</a>
+                <a href="#">X</a>
+                <a href="#">IN</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 The Grand Aura Hotel & Banquets. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- FULL SCREEN IMAGE GALLERY MODAL -->
+    <div id="galleryModal" class="modal">
+        <span class="close-modal" onclick="closeGallery()">&times;</span>
+        <h2 id="galleryTitle" class="modal-title">Gallery</h2>
+        <div id="galleryGrid" class="modal-grid">
+            <!-- Images will be injected here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- Link to JavaScript File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
